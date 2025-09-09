@@ -1,0 +1,9 @@
+DK是开发Java程序的工具集合
+JRE是运行Java程序的最小环境
+JVM是运行Java字节码的虚拟计算机
+关系JDK包含JRE包含JVM
+依赖JDK编译再依赖JRE、JVM执行
+配置了jdk/bin
+让系统可以找到javac.exe以及java.exe来执行相应命令
+Hello.java （源文件，人类编写） →【 javac  编译】→  Hello.class （字节码文件，JVM 可读） →【JVM 解析执行】→ 机器指令（操作系统执行）
+（多文件时：多个  .class  →【 jar  打包】→  xxx.jar  →【 java -jar  运行】
